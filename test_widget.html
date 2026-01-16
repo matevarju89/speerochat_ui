@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speero Chatbot Test</title>
+    <link rel="stylesheet" href="chatbot.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding-top: 100px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Speero Chatbot Test Page</h1>
+        <p>The chatbot widget should appear in the bottom right corner.</p>
+        <p>Make sure your API server is running on <code>http://localhost:8000</code></p>
+    </div>
+
+    <!-- Chatbot Scripts -->
+    <script src="chatbot.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            SpeeroChatbot.init({
+                apiEndpoint: 'https://speerochat-production.up.railway.app/api', // Point to your local or deployed API
+                theme: 'light'
+            });
+        });
+    </script>
+</body>
+</html>
